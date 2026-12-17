@@ -123,7 +123,7 @@ class ProblemYamlChecker(Checker):
             '/', '\\', '<', '>', '$', '"', "'",
             '?', '*', '|', ':', ';', '@', '#', '!'
         ]
-        if 'author' in problem_yaml:
+        if 'author' in problem_yaml and problem_yaml['author']:
             author_name = problem_yaml['author']
             if author_name.lower() == 'programmeringsolympiaden':
                 self.print_error("Having programmeringsolympiaden as author is bad practice (problem.yaml)")
